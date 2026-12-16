@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wevlo_purple">#7C3AED</color>
+    <color name="wevlo_indigo">#4F46E5</color>
+    <color name="wevlo_bg_dark">#121024</color>
+    <color name="wevlo_surface_dark">#191632</color>
+    <color name="wevlo_emerald">#10B981</color>
+    <color name="wevlo_rose">#F43F5E</color>
+</resources>
